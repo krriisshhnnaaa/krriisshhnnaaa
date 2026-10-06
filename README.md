@@ -75,7 +75,7 @@
 ## 👋 About Me
 
 ```typescript
-const ali: Developer = {
+const krriisshhnnaaa: Developer = {
   name:     "Krishnang Pandey",
   role:     "AI/ML Student , Chitkara University ",
   location: "🌍 Earth  ·  Open to Remote",
