@@ -48,11 +48,11 @@
 <br>
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=krriisshhnnaaa&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=krriisshhnnaaa&theme=tokyo-night&hide_border=true" width="48%" />
+<img src="https://![Krishnang's activity graph](https://vercel.app)" width="48%" />
 
 <br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=krriisshhnnaaa&theme=tokyonight&no-frame=true&row=1&column=7" width="95%" />
+<img src="![Trophies](https://github-profile-trophy-fork-two.vercel.app/?username=krriisshhnnaaa&theme=tokyonight&no-frame=true&row=1&column=7)" width="95%" />
 
 </div>
 
