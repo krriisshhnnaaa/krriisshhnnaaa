@@ -18,7 +18,6 @@
 ![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=for-the-badge&labelColor=8B4000)
 ![Full Time](https://img.shields.io/badge/👨‍💻_Full_Time-Seeking-4169E1?style=for-the-badge&labelColor=00008B)
 ![Remote](https://img.shields.io/badge/🌍_Remote-Preferred-9370DB?style=for-the-badge&labelColor=4B0082)
-![Mentoring](https://img.shields.io/badge/📚_Mentoring-Active-DC143C?style=for-the-badge&labelColor=8B0000)
 
 </div>
 
