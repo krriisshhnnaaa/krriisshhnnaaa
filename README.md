@@ -1,27 +1,44 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=krriisshhnnaaa"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=krriisshhnnaaa&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=krriisshhnnaaa&mode=dark&v=2026-11-11" width="100%" alt="Krishnang Pandey's repositories as an aquarium" />
-</picture></a>
+<a href="https://github.com/krriisshhnnaaa?tab=repositories">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/reef.svg">
+  <img src="assets/reef.svg" width="100%" alt="Krishnang Pandey • A whale shark swims over a coral reef.">
+</picture>
+</a>
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+<p align="center">
+  <em>One fish per public repo. More stars, bigger fish. The whale shark is just visiting.</em>
+</p>
+
+Hey, I’m **Krishnang**. I study AI and machine learning at Chitkara University. I like building tools I can use every day, from a blog editor that lives in my terminal to a filter for my inbox.
+
+[Portfolio](https://krishnang-dev-personal-website-proj.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/krishnang-pandey-b6064530a/) &nbsp;·&nbsp; [X](https://x.com/theoretical_phy) &nbsp;·&nbsp; [Arcade](https://krishnang-dev-personal-website-proj.vercel.app/fun/game/game.html)
+
+### Selected projects
+
+**[blogWRITER](https://github.com/krriisshhnnaaa/blogwriting-CLI-)** &nbsp; `C++17` `Gemini`<br>
+Write a post in your favorite editor, generate an optional cover, and export a standalone HTML page.
+
+**[GMr2](https://github.com/krriisshhnnaaa/GMr2)** &nbsp; `Python` `FastAPI` `Pub/Sub`<br>
+A Gmail prototype that combines inbox rules with an AI classifier to decide which messages to forward.
+
+**[Document pipeline](https://github.com/krriisshhnnaaa/gcp-document-processing-pipeline)** &nbsp; `Cloud Run` `BigQuery`<br>
+Drop a text file into Cloud Storage. A Python service saves a snippet, tags, and a word count in BigQuery.
+
+### Tools I use
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=krriisshhnnaaa&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=krriisshhnnaaa&mode=dark&v=2026-11-11" width="100%" alt="About Krishnang Pandey: Frontend or full-stack engineer" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/midnight.svg">
+  <img src="assets/midnight.svg" width="100%" alt="Python, C++, JavaScript, React, FastAPI, Google Cloud, Docker and Git floating between jellyfish.">
 </picture>
 
-<a href="https://github.com/krriisshhnnaaa/gcp-document-processing-pipeline"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=0&r=gcp-document-processing-pipeline&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=0&r=gcp-document-processing-pipeline&mode=dark&v=2026-11-11" width="49%" alt="gcp-document-processing-pipeline: " /></picture></a> <a href="https://github.com/krriisshhnnaaa/krishnang.dev-personal-website-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=1&r=krishnang.dev-personal-website-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=1&r=krishnang.dev-personal-website-project&mode=dark&v=2026-11-11" width="49%" alt="krishnang.dev-personal-website-project: hi everyone ! this is my personal website i will be using for all proffesional purposes, i aim to highlight all my strong points as a devloper as well as connect with employers, clients, seniors and fellow devlopers" /></picture></a>
-<a href="https://github.com/krriisshhnnaaa/GH-graph-automation-CLI-v1.0.0"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=2&r=GH-graph-automation-CLI-v1.0.0&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=2&r=GH-graph-automation-CLI-v1.0.0&mode=dark&v=2026-11-11" width="49%" alt="GH-graph-automation-CLI-v1.0.0: automating GH graphs and scheduling repository pushing. the program takes your local repository and pushes it to github over the period of a few days instead of uploading everything at once" /></picture></a> <a href="https://github.com/krriisshhnnaaa/GMr2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=3&r=GMr2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=krriisshhnnaaa&i=3&r=GMr2&mode=dark&v=2026-11-11" width="49%" alt="GMr2: " /></picture></a>
+<details>
+<summary>Dive deeper · 26 weeks of GitHub activity</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=krriisshhnnaaa&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=krriisshhnnaaa&mode=dark&v=2026-11-11" width="100%" alt="Languages: C++, HTML, JavaScript, Python, CSS, C" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/abyss.svg">
+  <img src="assets/abyss.svg" width="100%" alt="An anglerfish lights up my contribution calendar. Brighter squares mean more contributions.">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=krriisshhnnaaa&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=krriisshhnnaaa&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+</details>
 
-<a href="https://github.com/krriisshhnnaaa">GitHub</a> · <a href="https://x.com/theoretical_phy">X</a>
-
+<!-- Run python3 refresh.py with the GitHub CLI signed in to update the fish and calendar. -->
